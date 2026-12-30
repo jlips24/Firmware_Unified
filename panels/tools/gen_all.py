@@ -342,7 +342,15 @@ def native_controllers(prev: dict | None) -> dict:
 # ----------------------------------------------------------------------------- main
 
 # panels.yaml colour.scheme -> DisplayConfig color_scheme
-YAML_SCHEMES = {"MONO": 0, "BWR": 1, "BWY": 2, "BWRY": 3, "BWGBRY": 4, "GRAY4": 5}
+YAML_SCHEMES = {
+    "MONO": 0,
+    "BWR": 1,
+    "BWY": 2,
+    "BWRY": 3,
+    "BWGBRY": 4,
+    "GRAY4": 5,
+    "SEVEN_COLOR": 7
+}
 
 TOP_FROM_CLASS = ("status", "verified", "blocked_on", "blocked_detail", "modes", "modes_blocked",
                   "requires_escapes", "packets", "framed_hex", "drive_bytes", "fits", "equivalence",

@@ -1,0 +1,39 @@
+index: 45
+name: "ESP32 DevKit - Waveshare 5.65\" 7-Color"
+target: "esp32"
+connector_pins: [24]
+
+defaults:
+  power: "usb"
+
+install:
+  type: "esp32"
+  board: "esp32-n4"
+  firmwareLetter: "O"
+  githubRepo: "https://github.com/OpenDisplay/Firmware_Unified"
+
+system_config:
+  ic_type: 9
+  communication_modes: 0x01
+  device_flags: 0x00
+  pwr_pin: 0xff
+
+manufacturer_data:
+  manufacturer_id: 0x02
+  board_type: 0x01
+  board_revision: 0x01
+
+display:
+  reset_pin: 16
+  busy_pin: 4
+  dc_pin: 17
+  cs_pin: 5
+  data_pin: 23
+  clk_pin: 18
+  transmission_modes: 25
+
+power_defaults:
+  battery_sense_pin: 0xff
+  battery_sense_enable_pin: 0xff
+  voltage_scaling_factor: 0x00
+  deep_sleep_current_ua: 0

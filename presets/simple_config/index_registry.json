@@ -43,7 +43,8 @@
     "nrf54l15-xiao-driver": 41,
     "paperlesspaper-openpaper-7": 42,
     "paperlesspaper-openpaper-l": 43,
-    "heltec-wireless-paper": 44
+    "heltec-wireless-paper": 44,
+    "esp32-devkit-waveshare-565f": 45
   },
   "displays": {
     "ep154-200x200": 1,
@@ -101,7 +102,8 @@
     "tlsr-ep35y-184x384": 53,
     "ep293-128x296": 54,
     "ep579yr-792x272": 55,
-    "solum-r23-01-bwy-168x384": 56
+    "solum-r23-01-bwy-168x384": 56,
+    "ep565f-7color-600x448": 57
   },
   "power": {
     "usb": 1,

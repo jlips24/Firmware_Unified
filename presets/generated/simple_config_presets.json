@@ -4,9 +4,9 @@
  "schema_minor": 0,
  "generator": "presets/tools/gen_simple_config.py",
  "sources": {
-  "drive_presets_json_sha256": "5f6038768e91d59d9679364f6f21df18b77e97f8253571faecf286109b131f06",
+  "drive_presets_json_sha256": "fbcbb15727d2a232516e1a06c7a432f67df245004ac76c0165a7b19f0c255fac",
   "drive_presets_nrf52811_json_sha256": "747d78ba7cf46bde69e95ea883b06a20c958dac6e804dcd7c36223a42765aead",
-  "panels_yaml_sha256": "22d94c6d8497f60d511fddb6a459ba8a68001e8e24d4d9ae847d3c856f5bde62",
+  "panels_yaml_sha256": "95d1ea2c37d80181ee4ca0b8d5c571dff4989142828f4bb03b1f853b969dc750",
   "structs_h_sha256": "3d859939d6fc7aea0230190c334a3fa6a1a41daa0bbbf5b06610518dd536e8e1"
  },
  "targets": {
@@ -175,6 +175,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep73-spectra-800x480",
@@ -303,6 +304,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep73-spectra-800x480",
@@ -430,6 +432,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -556,6 +559,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -723,6 +727,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -891,6 +896,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep73-spectra-800x480",
@@ -1280,6 +1286,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -1381,6 +1388,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -1467,6 +1475,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -1553,6 +1562,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -1639,6 +1649,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -2107,6 +2118,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -2279,6 +2291,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -2403,6 +2416,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep73-spectra-800x480",
@@ -2496,6 +2510,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -2714,6 +2729,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -2843,6 +2859,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -2973,6 +2990,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep73-spectra-800x480",
@@ -3160,6 +3178,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -3395,6 +3414,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -3638,6 +3658,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -4117,6 +4138,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -4556,6 +4578,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -4657,6 +4680,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -4743,6 +4767,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -4829,6 +4854,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -4930,6 +4956,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -5226,6 +5253,7 @@
     "ep426-800x480",
     "ep42r-400x300",
     "ep42yr-400x300",
+    "ep565f-7color-600x448",
     "ep579yr-792x272",
     "ep583-648x480",
     "ep75-800x480",
@@ -5235,6 +5263,96 @@
     "display": "ep29yr-168x384",
     "bytes": 2844,
     "with_options": 3202
+   }
+  },
+  {
+   "id": "esp32-devkit-waveshare-565f",
+   "index": 45,
+   "name": "ESP32 DevKit - Waveshare 5.65\" 7-Color",
+   "target": "esp32",
+   "drive_class": "default",
+   "config_cap": 4096,
+   "connector_pins": [
+    24
+   ],
+   "supports_encryption": true,
+   "defaults": {
+    "power": "usb"
+   },
+   "install": {
+    "type": "esp32",
+    "board": "esp32-n4",
+    "firmwareLetter": "O",
+    "githubRepo": "https://github.com/OpenDisplay/Firmware_Unified"
+   },
+   "fields": {
+    "system_config": {
+     "ic_type": 9,
+     "communication_modes": 1,
+     "device_flags": 0,
+     "pwr_pin": 255
+    },
+    "manufacturer_data": {
+     "manufacturer_id": 2,
+     "board_type": 1,
+     "board_revision": 1
+    },
+    "display": {
+     "reset_pin": 16,
+     "busy_pin": 4,
+     "dc_pin": 17,
+     "cs_pin": 5,
+     "data_pin": 23,
+     "clk_pin": 18,
+     "transmission_modes": 25
+    },
+    "power_defaults": {
+     "battery_sense_pin": 255,
+     "battery_sense_enable_pin": 255,
+     "voltage_scaling_factor": 0,
+     "deep_sleep_current_ua": 0
+    }
+   },
+   "packets": [
+    {
+     "id": 1,
+     "body_hex": "09000100ff0000000000000000000000000000000000"
+    },
+    {
+     "id": 2,
+     "body_hex": "02000101000000000000000000000000000000000000"
+    }
+   ],
+   "displays_3x": [
+    "ep154-152x152",
+    "ep154-200x200",
+    "ep154yr-200x200",
+    "ep213-122x250",
+    "ep213r-122x250",
+    "ep215yr-160x296",
+    "ep266yr-184x360",
+    "ep29-128x296",
+    "ep293-128x296",
+    "ep29r-128x296",
+    "ep29yr-168x384",
+    "ep35yr-184x384",
+    "ep37yr-240x416",
+    "ep397-800x480",
+    "ep397yr-800x480",
+    "ep42-400x300",
+    "ep426-800x480",
+    "ep42r-400x300",
+    "ep42yr-400x300",
+    "ep565f-7color-600x448",
+    "ep579yr-792x272",
+    "ep583-648x480",
+    "ep75-800x480",
+    "ep75-bwry-800x480"
+   ],
+   "largest_config": {
+    "display": "ep29yr-168x384",
+    "bytes": 2788,
+    "with_options": 3146
    }
   }
  ],
@@ -10770,6 +10888,98 @@
     }
    },
    "no_drive": {}
+  },
+  {
+   "id": "ep565f-7color-600x448",
+   "index": 57,
+   "name": "Waveshare 5.65\" ACeP 7-Color (600×448)",
+   "connector_pins": [
+    24
+   ],
+   "panel_ic_type_2x": 80,
+   "drive_ref": "0x0050",
+   "fields": {
+    "display": {
+     "pixel_width": 600,
+     "pixel_height": 448,
+     "active_width_mm": 114,
+     "active_height_mm": 85,
+     "partial_update_support": 0,
+     "color_scheme": 7,
+     "full_update_mC": 12000
+    }
+   },
+   "drive": {
+    "bg22": {
+     "source": "panels/generated/drive_presets.json",
+     "key": "0x0050",
+     "panel_ic_type": 80,
+     "name": "EP565F_600x448",
+     "status": "untested",
+     "verified": "untested",
+     "modes": [
+      {
+       "index": 0,
+       "name": "full",
+       "refresh": "full",
+       "passes": 1,
+       "color_scheme": 7,
+       "verified": "untested"
+      }
+     ],
+     "frame_layout": {},
+     "requires_escapes": [],
+     "packets": [
+      {
+       "id": 177,
+       "number": 0,
+       "body_hex": "00010130750000000102030109010200010207a50000"
+      },
+      {
+       "id": 174,
+       "number": 0,
+       "body_hex": "000066756c6c00000000000000000701000000ffffffffffffffff000000000000000041000300ef080501370023230203000406c7c71d02303c0240000250370260220561025801c002e3aa0005640002503701040001011000030212000005010000010000"
+      }
+     ],
+     "framed_hex": "00b1160000010130750000000102030109010200010207a5000000ae6600000066756c6c00000000000000000701000000ffffffffffffffff000000000000000041000300ef080501370023230203000406c7c71d02303c0240000250370260220561025801c002e3aa0005640002503701040001011000030212000005010000010000",
+     "drive_bytes": 132
+    },
+    "default": {
+     "source": "panels/generated/drive_presets.json",
+     "key": "0x0050",
+     "panel_ic_type": 80,
+     "name": "EP565F_600x448",
+     "status": "untested",
+     "verified": "untested",
+     "modes": [
+      {
+       "index": 0,
+       "name": "full",
+       "refresh": "full",
+       "passes": 1,
+       "color_scheme": 7,
+       "verified": "untested"
+      }
+     ],
+     "frame_layout": {},
+     "requires_escapes": [],
+     "packets": [
+      {
+       "id": 177,
+       "number": 0,
+       "body_hex": "00010130750000000102030109010200010207a50000"
+      },
+      {
+       "id": 174,
+       "number": 0,
+       "body_hex": "000066756c6c00000000000000000701000000ffffffffffffffff000000000000000041000300ef080501370023230203000406c7c71d02303c0240000250370260220561025801c002e3aa0005640002503701040001011000030212000005010000010000"
+      }
+     ],
+     "framed_hex": "00b1160000010130750000000102030109010200010207a5000000ae6600000066756c6c00000000000000000701000000ffffffffffffffff000000000000000041000300ef080501370023230203000406c7c71d02303c0240000250370260220561025801c002e3aa0005640002503701040001011000030212000005010000010000",
+     "drive_bytes": 132
+    }
+   },
+   "no_drive": {}
   }
  ],
  "power": [
@@ -11047,5 +11257,5 @@
    "body_hex": "01080700409c0800ffff00040000000000000000ffff0000000000000000"
   }
  ],
- "combinations": 1047
+ "combinations": 1112
 }

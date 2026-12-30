@@ -994,6 +994,18 @@
    "preset_partial_update_support": null,
    "in_bg22_2x_map": false,
    "unified_nordic_map": null
+  },
+  "0x0050": {
+    "panel_ic_type": 80,
+    "bb_epaper_enum": "EP565F_600x448",
+    "alias_of": null,
+    "presets": ["ep565f-7color-600x448"],
+    "preset_color_scheme": 7,
+    "preset_pixel_width": 600,
+    "preset_pixel_height": 448,
+    "preset_partial_update_support": 0,
+    "in_bg22_2x_map": false,
+    "unified_nordic_map": null
   }
  }
 }

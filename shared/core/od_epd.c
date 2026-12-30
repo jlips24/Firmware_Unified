@@ -821,9 +821,54 @@ int od_epd_write_image_chunk(od_epd_t *e, const uint8_t *buf, size_t n)
     if (!e->paused) {
         return OD_ERR_STATE;
     }
-    if (n) {
-        e->io->data(buf, n);   /* streamed; never buffered */
+
+    if (!n) {
+        return OD_OK;
     }
+
+    /* Waveshare 5.65" seven-color panel:
+     * Convert OpenDisplay's palette indices to native panel codes.
+     *
+     * Black  -> Black
+     * White  -> White
+     * Green  -> Yellow
+     * Blue   -> Red
+     * Red    -> Blue
+     * Yellow -> Green
+     * Orange -> Orange
+     */
+    if (e->desc->width == 600 &&
+        e->desc->height == 448 &&
+        e->desc->colour_scheme == 7) {
+        static const uint8_t color_map[16] = {
+            0, 1, 5, 4, 3, 2, 6, 7,
+            8, 9, 10, 11, 12, 13, 14, 15
+        };
+
+        uint8_t converted[256];
+
+        while (n > 0) {
+            size_t count = n < sizeof(converted)
+                ? n
+                : sizeof(converted);
+
+            for (size_t i = 0; i < count; i++) {
+                uint8_t byte = buf[i];
+
+                converted[i] =
+                    (color_map[byte >> 4] << 4) |
+                    color_map[byte & 0x0F];
+            }
+
+            e->io->data(converted, count);
+
+            buf += count;
+            n -= count;
+        }
+    } else {
+        e->io->data(buf, n);
+    }
+
     return OD_OK;
 }
 

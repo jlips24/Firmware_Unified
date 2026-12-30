@@ -416,7 +416,7 @@ static const uint8_t kSchemeWhiteValue[] = {
     0x11,  // 4: OD_COLOR_SCHEME_BWGBRY — 4bpp Spectra6, nibble 1 = white
     0xFF,  // 5: OD_COLOR_SCHEME_GRAY4 — 2bpp gray, code 11b per pixel = white
     0xFF,  // 6: OD_COLOR_SCHEME_GRAY16 — 4bpp Seeed 16-gray, nibble 15 = white
-    0xFF,  // 7: OD_COLOR_SCHEME_SEVEN_COLOR — currently rendered as a mono stub
+    0x11,  // 7: OD_COLOR_SCHEME_SEVEN_COLOR — 4bpp, code 1 = white
 };
 
 // Spectra 6 footer swatches: palette order black/white/yellow/red/blue/green →

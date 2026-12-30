@@ -952,6 +952,66 @@ panels:
         - "12"                  # DRF
         - "@delay 20"           # BUSY is not low yet the moment DRF ends; the legacy firmware waits 1 ms first
         - "@busy"
+  # ---------------------------------------------------------------------------
+  # Waveshare 5.65" ACeP 7-Color E-Paper Module (F)
+  # Source: GxEPD2_565c (verified on physical hardware)
+  # Full refresh only; controller model unknown.
+  - id: 0x0050
+    status: untested
+    name: EP565F_600x448
+    part: Waveshare_5in65F
+    controller: unknown
+    geometry: { width: 600, height: 448 }
+
+    colour:
+      scheme: SEVEN_COLOR
+      plane_format: 4bpp_packed
+      # Native controller codes:
+      # 0=black, 1=white, 2=green, 3=blue,
+      # 4=red, 5=yellow, 6=orange.
+      # The 4-entry code_map is not used for seven-color frames.
+      code_map: [0, 1, 2, 3]
+
+    busy:
+      usable: true
+      idle_level: 1
+      timeout_ms: 30000
+
+    lut:
+      supported: false
+
+    sleep_sequence:
+      - "02"
+      - "@busy"
+      - "07 A5"
+
+    modes:
+      - name: full
+        color_scheme: 7
+        init: full
+        passes: 1
+
+    init_sequences:
+      full:
+        - "00 EF 08"       # Panel settings
+        - "01 37 00 23 23" # Power settings
+        - "03 00"          # Power-off sequence
+        - "06 C7 C7 1D"    # Booster soft start
+        - "30 3C"          # PLL
+        - "40 00"          # Temperature sensor
+        - "50 37"          # VCOM and data interval
+        - "60 22"          # Timing control
+        - "61 02 58 01 C0" # Resolution: 600 x 448
+        - "E3 AA"
+        - "@delay 100"
+        - "50 37"
+        - "04"             # Power on
+        - "@busy"
+        - "10"             # Begin image transfer
+        - "@image"
+        - "12 00"          # Full refresh
+        - "@delay 1"
+        - "@busy"
 
 native_controllers:
 

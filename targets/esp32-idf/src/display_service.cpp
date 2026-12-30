@@ -925,13 +925,29 @@ void initDisplay(){
 /* Bits per pixel the boot renderer draws for the built-in drivers' framebuffers. */
 int displayBootBitsPerPixel(uint8_t colorScheme) {
     if (colorScheme == OD_COLOR_SCHEME_GRAY8) return 0;
-    if (displayUsesNativeDriver() && (od_controller_esp()->flags & OD_CTRL_FLAG_GRAY16) != 0u) {
+
+    if (displayUsesNativeDriver() &&
+        (od_controller_esp()->flags & OD_CTRL_FLAG_GRAY16) != 0u) {
         return 4;
     }
-    if (colorScheme == OD_COLOR_SCHEME_BWGBRY || colorScheme == OD_COLOR_SCHEME_GRAY16) return 4;
-    if (colorScheme == OD_COLOR_SCHEME_BWRY || colorScheme == OD_COLOR_SCHEME_GRAY4) return 2;
-    if (colorScheme == OD_COLOR_SCHEME_MONO || colorScheme == OD_COLOR_SCHEME_BWR ||
-        colorScheme == OD_COLOR_SCHEME_BWY || colorScheme == OD_COLOR_SCHEME_SEVEN_COLOR) return 1;
+
+    if (colorScheme == OD_COLOR_SCHEME_BWGBRY ||
+        colorScheme == OD_COLOR_SCHEME_GRAY16 ||
+        colorScheme == OD_COLOR_SCHEME_SEVEN_COLOR) {
+        return 4;
+    }
+
+    if (colorScheme == OD_COLOR_SCHEME_BWRY ||
+        colorScheme == OD_COLOR_SCHEME_GRAY4) {
+        return 2;
+    }
+
+    if (colorScheme == OD_COLOR_SCHEME_MONO ||
+        colorScheme == OD_COLOR_SCHEME_BWR ||
+        colorScheme == OD_COLOR_SCHEME_BWY) {
+        return 1;
+    }
+
     return 0;
 }
 
